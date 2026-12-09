@@ -1,23 +1,26 @@
-# Hi, I'm Jervey Calusin
+![Jervey Calusin — data, design, and sports](assets/profile-banner.svg)
 
-I'm a second-year BS Computer Science student at Manuel S. Enverga University Foundation. I'm learning by building projects in data analysis, visualization, and software development.
+I'm a second-year BS Computer Science student at **Manuel S. Enverga University Foundation**. I learn by building projects in data analysis, visualization, and software development.
 
-Sports are a big part of what interests me, and I enjoy exploring how data can help explain what happens on the court and beyond.
+I'm a big sports fan, so sports analytics is a field I'm especially interested in exploring.
 
-## What I'm working on
+### What I'm working on
 
-- Practicing data cleaning, SQL, and data visualization with real datasets
-- Building dashboards that make information easier to understand
-- Developing research skills and finding creative ways to approach problems
-- Exploring sports analytics, including an NBA front-office project in progress
+📊 **Data & dashboards** — Practicing data cleaning, SQL, and visualization with real datasets.
 
-## Tools I'm learning and using
+🏀 **Sports analytics** — Exploring NBA data through a front-office project that's still in progress.
 
-**Data:** Python, MySQL, Power BI  
-**Programming and web:** Java, C++, HTML, CSS, JavaScript  
-**Building and design:** Supabase, Vercel, Figma, VS Code, IntelliJ IDEA  
-**AI-assisted work:** Claude and Codex
+🔎 **Research & problem-solving** — Developing my research skills and finding creative ways to approach questions.
 
-## Connect
+### Tools I'm learning and using
 
-[Email](mailto:yeverjcalusin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jervey-calusin-0254a2268) · [Instagram](https://www.instagram.com/yy3v._/)
+| Area | Tools |
+| :--- | :--- |
+| **Data** | Python · MySQL · Power BI |
+| **Programming & web** | Java · C++ · HTML · CSS · JavaScript |
+| **Building & design** | Supabase · Vercel · Figma · VS Code · IntelliJ IDEA |
+| **AI-assisted work** | Claude · Codex |
+
+### Connect
+
+[Email](mailto:yeverjcalusin@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jervey-calusin-0254a2268) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/yy3v._/)
