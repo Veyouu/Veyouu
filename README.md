@@ -1,24 +1,27 @@
 ![Jervey Calusin — data, design, and sports](assets/profile-banner.svg)
 
-I'm a second-year BS Computer Science student at **Manuel S. Enverga University Foundation**. I learn by building projects in data analysis, visualization, and software development.
+I'm a second-year BS Computer Science student at **Manuel S. Enverga University Foundation**, learning through projects in data analysis, visualization, and software development.
 
-I'm a big sports fan, so sports analytics is a field I'm especially interested in exploring.
+Sports are a particular interest of mine, and I'm exploring how data can help us better understand the game.
 
-### What I'm working on
+### Current focus
 
-📊 **Data & dashboards** — Practicing data cleaning, SQL, and visualization with real datasets.
+<img src="assets/data.svg" alt="" width="22" height="22" /> &nbsp; **Data and dashboards**  
+Practicing data cleaning, SQL, and visualization with real datasets.
 
-🏀 **Sports analytics** — Exploring NBA data through a front-office project that's still in progress.
+<img src="assets/sports.svg" alt="" width="22" height="22" /> &nbsp; **Sports analytics**  
+Exploring NBA data through a front-office project in progress.
 
-🔎 **Research & problem-solving** — Developing my research skills and finding creative ways to approach questions.
+<img src="assets/research.svg" alt="" width="22" height="22" /> &nbsp; **Research and problem-solving**  
+Developing research skills and finding creative ways to approach questions.
 
 ### Tools I'm learning and using
 
 | Area | Tools |
 | :--- | :--- |
 | **Data** | Python · MySQL · Power BI |
-| **Programming & web** | Java · C++ · HTML · CSS · JavaScript |
-| **Building & design** | Supabase · Vercel · Figma · VS Code · IntelliJ IDEA |
+| **Programming and web** | Java · C++ · HTML · CSS · JavaScript |
+| **Building and design** | Supabase · Vercel · Figma · VS Code · IntelliJ IDEA |
 | **AI-assisted work** | Claude · Codex |
 
 ### Connect
