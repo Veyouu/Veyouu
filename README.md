@@ -1,66 +1,23 @@
-<!-- PROFILE README for Jervey Calusin -->
+# Hi, I'm Jervey Calusin
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:98C9A3,100:CDE7BE&height=120&text=Hi!%20I'm%20Jervey%20Calusin🍵&fontAlign=50&fontColor=ffffff&fontSize=40&animation=fadeIn" />
-</p>
+I'm a second-year BS Computer Science student at Manuel S. Enverga University Foundation. I'm learning by building projects in data analysis, visualization, and software development.
 
-<h3 align="center">🍃 Analyze • Build • Improve</h3>
-<h4 align="center">📊 Aspiring Data Analyst | 🗄️ MySQL Focus | 💻 CS Student</h4>
+Sports are a big part of what interests me, and I enjoy exploring how data can help explain what happens on the court and beyond.
 
----
+## What I'm working on
 
-### 🍵 About Me  
-💻 BS Computer Science student @ Manuel S. Enverga University Foundation  
-🌱 Based in **Lucena City, Philippines**  
-📊 Focused on **Data Analytics, SQL, and Python**  
-🧠 Currently learning **data cleaning, visualization, and database design**  
-🎧 I like calm workflows, structured data, and matcha aesthetics  
+- Practicing data cleaning, SQL, and data visualization with real datasets
+- Building dashboards that make information easier to understand
+- Developing research skills and finding creative ways to approach problems
+- Exploring sports analytics, including an NBA front-office project in progress
 
----
+## Tools I'm learning and using
 
-### 📊 Core Skills  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,git,vscode,figma" />
-</p>
+**Data:** Python, MySQL, Power BI  
+**Programming and web:** Java, C++, HTML, CSS, JavaScript  
+**Building and design:** Supabase, Vercel, Figma, VS Code, IntelliJ IDEA  
+**AI-assisted work:** Claude and Codex
 
----
+## Connect
 
-### 🗄️ Data Projects (In Progress)  
-📈 Sales data analysis using **MySQL + Python**  
-📊 Data visualization dashboards (beginner level)  
-🧹 Data cleaning and preprocessing practice datasets  
-💡 Exploring **real-world datasets + query optimization**  
-
----
-
-
-
-### 💌 Connect With Me  
-<p align="center">
-  <a href="mailto:yeverjcalusin@gmail.com">
-    <img src="https://img.shields.io/badge/Email-98C9A3?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/jervey-calusin-0254a2268">
-    <img src="https://img.shields.io/badge/LinkedIn-7FB77E?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://www.instagram.com/yy3v._/">
-    <img src="https://img.shields.io/badge/Instagram-A8D5BA?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
-  <a href="https://github.com/jerveycalusin">
-    <img src="https://img.shields.io/badge/GitHub-CDE7BE?style=for-the-badge&logo=github&logoColor=black">
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://media.giphy.com/media/l0HlQ7LRalQqdWfao/giphy.gif" width="200" />
-</p>
-
-<p align="center">
-  <i>“Clean data. Clear insights. Calm mind. 🍵”</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:CDE7BE,100:98C9A3&height=100&section=footer" />
-</p>
+[Email](mailto:yeverjcalusin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jervey-calusin-0254a2268) · [Instagram](https://www.instagram.com/yy3v._/)
