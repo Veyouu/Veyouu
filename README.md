@@ -1,59 +1,50 @@
 ![Jervey Calusin — data analytics and sports](assets/profile-banner.svg)
 
-**Data analytics student turning basketball questions into clear, decision-ready dashboards.**
+**Computer Science student interested in data analytics, visualization, and sports.**
 
-I'm a second-year BS Computer Science student at **Manuel S. Enverga University Foundation**. I build projects that take messy data, validate it, model it in SQL, and present it in dashboards people can actually use. Basketball is where I like to practice, because every team decision comes down to a data question.
+I'm a second-year BS Computer Science student at **Manuel S. Enverga University Foundation**. I'm learning to clean and validate data, work with SQL, and build dashboards that make information easier to understand. Basketball is one of the areas where I enjoy putting those skills into practice.
 
-> **Open to:** data analyst and BI internship opportunities. *(Edit or delete this line.)*
-
----
-
-### Featured project
-
-<img src="assets/sports.svg" alt="" width="22" height="22" /> &nbsp; **[NBA Front Office Decision Hub](https://github.com/Veyouu/nba-front-office-decision-hub)** · *In progress*
-
-**The question:** can public data help a front office judge player value and contracts more clearly?
-
-![Dashboard preview](assets/dashboard-preview.png)
-*(Add a screenshot or short GIF of your Power BI report here.)*
-
-**What's built so far**
-- An eight-season, retrospective player-impact explorer
-- Data validation checks, with cleaning decisions documented
-- A MySQL data model
-- A Power BI report
-
-**Tools:** Python · MySQL · Power BI
-
-**Honest status:** salary and venue data, source permissions, and the predictive analysis are still being validated. The current player-impact results are descriptive, not predictive.
+> Open to data analyst and business intelligence internship opportunities.
 
 ---
 
-### What I do
+## Featured project
+
+### [NBA Front Office Decision Hub](https://github.com/Veyouu/nba-front-office-decision-hub)
+
+**Sports analytics · In progress**
+
+Can public data help explore questions about player impact and front-office decisions? This project brings together an eight-season retrospective player-impact explorer, data validation checks, a MySQL model, and a Power BI report.
+
+**Python · MySQL · Power BI**
+
+The current player-impact results are descriptive. Salary and venue data, source permissions, and predictive analysis still need further validation.
+
+[Explore the project →](https://github.com/Veyouu/nba-front-office-decision-hub)
+
+---
+
+## What I'm learning
 
 <img src="assets/data.svg" alt="" width="22" height="22" /> &nbsp; **Data analysis and visualization**  
-Clean and validate data, write SQL queries, and build dashboards that make information easier to understand.
+Cleaning and validating data, writing SQL queries, and building dashboards.
 
 <img src="assets/research.svg" alt="" width="22" height="22" /> &nbsp; **Research and problem-solving**  
-Check sources, document limitations, and look for creative ways to approach a question.
+Checking sources, documenting limitations, and finding creative ways to approach questions.
 
----
+## Tools I'm learning and using
 
-### Tools
+**Data**  
+<img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL" height="36" /> &nbsp; <img src="https://img.shields.io/badge/Power%20BI-172C25?style=flat-square&amp;logo=powerbi&amp;logoColor=F2C811" alt="Power BI" />
 
-| Area | Tools |
-| :--- | :--- |
-| **Data** | Python · MySQL · Power BI |
-| **Programming and web** | Java · C++ · HTML · CSS · JavaScript |
-| **Building and design** | Supabase · Vercel · Figma · VS Code · IntelliJ IDEA |
-| **AI-assisted work** | Claude · Codex |
+**Programming and web**  
+<img src="https://skillicons.dev/icons?i=java,cpp,html,css,js" alt="Java, C++, HTML, CSS, and JavaScript" height="36" />
 
----
+**Building and design**  
+<img src="https://skillicons.dev/icons?i=supabase,vercel,figma,vscode,idea" alt="Supabase, Vercel, Figma, VS Code, and IntelliJ IDEA" height="36" />
 
-### Other projects *(optional: add only the ones with public repos)*
-
-- **[Project name](link)**: one line on what it does and the tools used
-- **[Project name](link)**: one line on what it does and the tools used
+**AI-assisted work**  
+<img src="https://img.shields.io/badge/Claude-172C25?style=flat-square&amp;logo=claude&amp;logoColor=white" alt="Claude" /> &nbsp; <img src="https://img.shields.io/badge/Codex-172C25?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="Codex" />
 
 ---
 
