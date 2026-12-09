@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-  <title id="title">Jervey Calusin — data, design, sports</title>
-  <desc id="desc">Dark navy banner with a mint accent and a subtle court-inspired line pattern.</desc>
-  <rect width="1200" height="260" rx="18" fill="#111d27"/>
-  <path d="M0 0h12v260H0z" fill="#94c7a8"/>
-  <g fill="none" stroke="#49675e" stroke-width="2" opacity=".55">
-    <circle cx="1070" cy="130" r="150"/>
-    <circle cx="1070" cy="130" r="91"/>
-    <path d="M920 130h280M1070 0v260"/>
-  </g>
-  <text x="58" y="62" fill="#94c7a8" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4">DATA  /  DESIGN  /  SPORTS</text>
-  <text x="55" y="139" fill="#f3f7f4" font-family="Arial, sans-serif" font-size="54" font-weight="700">Jervey Calusin</text>
-  <text x="58" y="189" fill="#bdcfc6" font-family="Arial, sans-serif" font-size="21">Computer Science student · Aspiring data analyst</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">Jervey Calusin — data analytics and sports</title>
+  <desc id="desc">Navy banner with a decorative dashboard-inspired graphic.</desc>
+  <rect width="1200" height="270" rx="18" fill="#111d27"/>
+  <rect x="0" y="0" width="8" height="270" fill="#8bc9a4"/>
+  <text x="55" y="62" fill="#9bd4af" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">DATA ANALYTICS  /  SPORTS</text>
+  <text x="53" y="132" fill="#f3f7f4" font-family="Arial, sans-serif" font-size="52" font-weight="700">Jervey Calusin</text>
+  <text x="55" y="180" fill="#c3d4cc" font-family="Arial, sans-serif" font-size="20">Computer Science student · Aspiring data analyst</text>
+  <rect x="840" y="32" width="300" height="206" rx="12" fill="#182c35" stroke="#36534d"/>
+  <path d="M860 76h260M860 117h260M860 158h260M860 199h260" stroke="#304740" stroke-width="1"/>
+  <path d="M874 178h25v22h-25zm40-29h25v51h-25zm40 13h25v38h-25zm40-54h25v92h-25zm40 19h25v73h-25zm40-52h25v125h-25z" fill="#4f8b70" opacity=".75"/>
+  <path d="M886 146l40-21 40 10 40-38 40 8 40-37" fill="none" stroke="#a9dfb9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#c0e9ca"><circle cx="886" cy="146" r="4"/><circle cx="926" cy="125" r="4"/><circle cx="966" cy="135" r="4"/><circle cx="1006" cy="97" r="4"/><circle cx="1046" cy="105" r="4"/><circle cx="1086" cy="68" r="4"/></g>
 </svg>
